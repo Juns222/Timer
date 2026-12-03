@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "High-precision HIIT, Tabata, EMOM, and sprint interval workout timer PWA with Web Audio synthesis, TTS coaching, Screen Wake Lock, and workout journal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

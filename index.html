@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Cadence — 고정밀 인터벌 운동 타이머</title>
+    <meta
+      name="description"
+      content="HIIT, 타바타, EMOM, 스프린트를 위한 고정밀 델타타임 인터벌 운동 타이머 PWA. Web Audio 신디사이저 비프음, 음성 안내, 화면 꺼짐 방지, 운동 기록 지원."
+    />
+    <meta property="og:title" content="Cadence — 고정밀 인터벌 운동 타이머" />
+    <meta
+      property="og:description"
+      content="HIIT, 타바타, EMOM, 스프린트를 위한 고정밀 델타타임 인터벌 운동 타이머 PWA."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#0F172A" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Cadence" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <!-- 눈누(Noonnu) CDN: Paperozi 700/800 + Pretendard 400/600/700 (@font-face in src/index.css) -->
+    <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="https://fastly.jsdelivr.net/gh/projectnoonnu/2408-3@1.0/Paperlogy-8ExtraBold.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff"
+      href="https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff"
+      crossorigin
+    />
+  </head>
+  <body class="bg-[#0F172A] text-slate-100 antialiased selection:bg-emerald-500/30 selection:text-emerald-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
