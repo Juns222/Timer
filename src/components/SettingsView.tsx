@@ -32,14 +32,12 @@ const ToggleRow: React.FC<ToggleRowProps> = ({ label, description, checked, onTo
       role="switch"
       aria-checked={checked}
       onClick={onToggle}
-      className={`relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full transition-colors ${
-        checked ? 'bg-emerald-500' : 'bg-slate-700'
-      }`}
+      className={`relative inline-flex h-7 w-12 shrink-0 cursor-pointer items-center rounded-full transition-colors ${checked ? 'bg-emerald-500' : 'bg-slate-700'
+        }`}
     >
       <span
-        className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${
-          checked ? 'translate-x-6' : 'translate-x-1'
-        }`}
+        className={`inline-block h-5 w-5 transform rounded-full bg-white shadow transition-transform ${checked ? 'translate-x-6' : 'translate-x-1'
+          }`}
       />
     </button>
   </div>
@@ -314,22 +312,20 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 <button
                   type="button"
                   onClick={() => update('ttsLang', 'ko-KR')}
-                  className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors ${
-                    settings.ttsLang === 'ko-KR'
+                  className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors ${settings.ttsLang === 'ko-KR'
                       ? 'bg-slate-100 text-slate-950'
                       : 'text-slate-400 hover:text-white'
-                  }`}
+                    }`}
                 >
                   한국어
                 </button>
                 <button
                   type="button"
                   onClick={() => update('ttsLang', 'en-US')}
-                  className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors ${
-                    settings.ttsLang === 'en-US'
+                  className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors ${settings.ttsLang === 'en-US'
                       ? 'bg-slate-100 text-slate-950'
                       : 'text-slate-400 hover:text-white'
-                  }`}
+                    }`}
                 >
                   English
                 </button>
@@ -349,11 +345,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     key={sec}
                     type="button"
                     onClick={() => update('countdownSeconds', sec)}
-                    className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors tabular-nums ${
-                      settings.countdownSeconds === sec
+                    className={`min-h-[36px] rounded-lg px-3 text-xs font-semibold transition-colors tabular-nums ${settings.countdownSeconds === sec
                         ? 'bg-slate-100 text-slate-950'
                         : 'text-slate-400 hover:text-white'
-                    }`}
+                      }`}
                   >
                     {sec === 0 ? '끄기' : `${sec}초`}
                   </button>
@@ -393,11 +388,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 key={preset.id}
                 type="button"
                 onClick={() => handleAudition(preset.id)}
-                className={`flex min-h-[96px] flex-col justify-between rounded-xl border p-4 text-left transition-all active:scale-[0.98] ${
-                  isPlaying
+                className={`flex min-h-[96px] flex-col justify-between rounded-xl border p-4 text-left transition-all active:scale-[0.98] ${isPlaying
                     ? 'border-emerald-400 bg-emerald-500/10'
                     : 'border-slate-800 bg-slate-950/60 hover:border-slate-700 hover:bg-slate-900'
-                }`}
+                  }`}
               >
                 <div className="flex w-full items-start justify-between gap-2">
                   <div>
@@ -405,11 +399,10 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                     <div className="text-xs font-medium text-emerald-400">{preset.nameKo}</div>
                   </div>
                   <span
-                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${
-                      isPlaying
+                    className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-lg ${isPlaying
                         ? 'bg-emerald-500 text-slate-950'
                         : 'bg-slate-800 text-slate-300'
-                    }`}
+                      }`}
                   >
                     <Play className="h-3.5 w-3.5 fill-current" aria-hidden="true" />
                   </span>
